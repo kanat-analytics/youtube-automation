@@ -297,3 +297,12 @@
 2026-11-29 12:43:01,373 | INFO | History saved: 66 rows
 2026-11-29 12:43:01,373 | INFO | Finish
 2026-11-29 12:43:02,763 | INFO | Google Sheets updated: 66 rows
+2026-11-30 14:39:10,272 | INFO | --- Channel: kanat ---
+2026-11-30 14:39:10,272 | INFO | Start: channel UCINGv5BTWX46SKotKLWPn4Q
+2026-11-30 14:39:10,557 | INFO | Video IDs collected: 2
+2026-11-30 14:39:10,623 | INFO | Clean table: 2 rows
+2026-11-30 14:39:10,674 | INFO | Subscribers: 0
+2026-11-30 14:39:10,676 | INFO | Quality check passed
+2026-11-30 14:39:10,680 | INFO | History saved: 68 rows
+2026-11-30 14:39:10,680 | INFO | Finish
+2026-11-30 14:39:12,773 | INFO | Google Sheets updated: 68 rows
