@@ -486,3 +486,12 @@
 2026-12-21 11:16:28,797 | INFO | History saved: 108 rows
 2026-12-21 11:16:28,797 | INFO | Finish
 2026-12-21 11:16:31,157 | INFO | Google Sheets updated: 108 rows
+2026-12-22 10:52:37,619 | INFO | --- Channel: kanat ---
+2026-12-22 10:52:37,619 | INFO | Start: channel UCINGv5BTWX46SKotKLWPn4Q
+2026-12-22 10:52:37,914 | INFO | Video IDs collected: 2
+2026-12-22 10:52:37,989 | INFO | Clean table: 2 rows
+2026-12-22 10:52:38,062 | INFO | Subscribers: 0
+2026-12-22 10:52:38,064 | INFO | Quality check passed
+2026-12-22 10:52:38,069 | INFO | History saved: 110 rows
+2026-12-22 10:52:38,069 | INFO | Finish
+2026-12-22 10:52:40,279 | INFO | Google Sheets updated: 110 rows
