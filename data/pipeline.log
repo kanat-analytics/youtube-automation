@@ -495,3 +495,12 @@
 2026-12-22 10:52:38,069 | INFO | History saved: 110 rows
 2026-12-22 10:52:38,069 | INFO | Finish
 2026-12-22 10:52:40,279 | INFO | Google Sheets updated: 110 rows
+2026-12-23 10:59:49,847 | INFO | --- Channel: kanat ---
+2026-12-23 10:59:49,847 | INFO | Start: channel UCINGv5BTWX46SKotKLWPn4Q
+2026-12-23 10:59:50,069 | INFO | Video IDs collected: 2
+2026-12-23 10:59:50,160 | INFO | Clean table: 2 rows
+2026-12-23 10:59:50,256 | INFO | Subscribers: 0
+2026-12-23 10:59:50,258 | INFO | Quality check passed
+2026-12-23 10:59:50,263 | INFO | History saved: 112 rows
+2026-12-23 10:59:50,263 | INFO | Finish
+2026-12-23 10:59:51,695 | INFO | Google Sheets updated: 112 rows
