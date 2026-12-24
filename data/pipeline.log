@@ -504,3 +504,12 @@
 2026-12-23 10:59:50,263 | INFO | History saved: 112 rows
 2026-12-23 10:59:50,263 | INFO | Finish
 2026-12-23 10:59:51,695 | INFO | Google Sheets updated: 112 rows
+2026-12-24 10:59:37,493 | INFO | --- Channel: kanat ---
+2026-12-24 10:59:37,493 | INFO | Start: channel UCINGv5BTWX46SKotKLWPn4Q
+2026-12-24 10:59:37,715 | INFO | Video IDs collected: 2
+2026-12-24 10:59:37,808 | INFO | Clean table: 2 rows
+2026-12-24 10:59:37,876 | INFO | Subscribers: 0
+2026-12-24 10:59:37,878 | INFO | Quality check passed
+2026-12-24 10:59:37,882 | INFO | History saved: 114 rows
+2026-12-24 10:59:37,882 | INFO | Finish
+2026-12-24 10:59:39,325 | INFO | Google Sheets updated: 114 rows
