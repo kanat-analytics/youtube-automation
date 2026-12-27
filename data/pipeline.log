@@ -531,3 +531,12 @@
 2026-12-26 10:40:28,044 | INFO | History saved: 118 rows
 2026-12-26 10:40:28,044 | INFO | Finish
 2026-12-26 10:40:30,018 | INFO | Google Sheets updated: 118 rows
+2026-12-27 10:45:33,487 | INFO | --- Channel: kanat ---
+2026-12-27 10:45:33,488 | INFO | Start: channel UCINGv5BTWX46SKotKLWPn4Q
+2026-12-27 10:45:33,716 | INFO | Video IDs collected: 2
+2026-12-27 10:45:33,792 | INFO | Clean table: 2 rows
+2026-12-27 10:45:33,853 | INFO | Subscribers: 0
+2026-12-27 10:45:33,855 | INFO | Quality check passed
+2026-12-27 10:45:33,860 | INFO | History saved: 120 rows
+2026-12-27 10:45:33,860 | INFO | Finish
+2026-12-27 10:45:35,415 | INFO | Google Sheets updated: 120 rows
